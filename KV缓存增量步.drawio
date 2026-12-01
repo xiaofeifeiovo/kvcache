@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="drawio" version="32.6.10" type="device">
+  <diagram id="KV缓存增量步" name="KV缓存增量步">
+    <mxGraphModel dx="1400" dy="470" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="470" background="#FFFFFF" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" value="\(x_4\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=30;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="0" y="215" width="60" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="" style="rounded=1;arcSize=3;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.2;" vertex="1" parent="1">
+          <mxGeometry x="180" y="30" width="360" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;b&gt;第一个块&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=24;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="180" y="38" width="360" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="\(u=z_4^{(0)}\) 投影为 \(q_4^{(1)},\,k_4^{(1)},\,v_4^{(1)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="190" y="78" width="340" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="\(K^{(1)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=22;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="250" y="130" width="95" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="\(V^{(1)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=22;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="345" y="130" width="95" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="210" y="166" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="\(k_1^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="166" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="\(v_1^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="345" y="166" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="2" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="210" y="208" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="\(k_2^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="208" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="\(v_2^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="345" y="208" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="3" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="210" y="250" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="\(k_3^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="250" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="\(v_3^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="345" y="250" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="4" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="210" y="292" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="\(k_4^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FCEBD6;strokeColor=#E88A24;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="292" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="\(v_4^{(1)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FCEBD6;strokeColor=#E88A24;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="345" y="292" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="读取&lt;br&gt;缓存" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#2878D0;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="448" y="166" width="70" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="新写入" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#E88A24;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="448" y="292" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="\(q_4^{(1)}\) 与 4 个键点积，得到 4 个分数&lt;br&gt;softmax 后对 4 个值加权，再经 \(W_O^{(1)}\)、残差和 FFN" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=19;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="192" y="350" width="336" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="" style="rounded=1;arcSize=3;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.2;" vertex="1" parent="1">
+          <mxGeometry x="680" y="30" width="360" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="&lt;b&gt;第二个块&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=24;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="680" y="38" width="360" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="\(u=z_4^{(1)}\) 投影为 \(q_4^{(2)},\,k_4^{(2)},\,v_4^{(2)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="690" y="78" width="340" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" value="\(K^{(2)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=22;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="750" y="130" width="95" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="\(V^{(2)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=22;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="845" y="130" width="95" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="710" y="166" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="\(k_1^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="750" y="166" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="\(v_1^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="845" y="166" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="2" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="710" y="208" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="\(k_2^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="750" y="208" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="\(v_2^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="845" y="208" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="3" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="710" y="250" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="\(k_3^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="750" y="250" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="\(v_3^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#E3EEFA;strokeColor=#2878D0;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="845" y="250" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="4" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#555555;fontFamily=Times New Roman;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="710" y="292" width="30" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="\(k_4^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FCEBD6;strokeColor=#E88A24;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="750" y="292" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="\(v_4^{(2)}\)" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FCEBD6;strokeColor=#E88A24;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=22;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="845" y="292" width="95" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="读取&lt;br&gt;缓存" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#2878D0;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="948" y="166" width="70" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="新写入" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#E88A24;fontFamily=Songti SC;fontSize=20;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="948" y="292" width="70" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="\(q_4^{(2)}\) 与 4 个键点积，得到 4 个分数&lt;br&gt;softmax 后对 4 个值加权，再经 \(W_O^{(2)}\)、残差和 FFN" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Songti SC;fontSize=19;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="692" y="350" width="336" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" value="词表&lt;br&gt;输出层" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2.2;fontFamily=Songti SC;fontSize=22;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="190" width="110" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" value="\(x_5\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=30;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="215" width="60" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=10;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c1" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=10;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c2" target="c22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=10;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c22" target="c42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c47" value="" style="edgeStyle=none;html=1;rounded=0;strokeColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=10;startArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c42" target="c43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" value="\(z_4^{(0)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=26;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="60" y="180" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" value="\(z_4^{(1)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=26;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="540" y="180" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" value="\(z_4^{(2)}\)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;fontFamily=Times New Roman;fontSize=26;strokeColor=none;fillColor=none;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="180" width="140" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

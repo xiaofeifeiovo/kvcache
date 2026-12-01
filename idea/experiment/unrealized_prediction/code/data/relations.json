@@ -1,0 +1,12 @@
+{
+  "capital":         {"prefix": "the capital of {S} is", "slot": "the capital", "style": "proper"},
+  "language":        {"prefix": "the official language of {S} is", "slot": "the official language", "style": "proper"},
+  "currency":        {"prefix": "the currency of {S} is the", "slot": "the currency", "evidence": "{slot} is the {X}", "style": "proper"},
+  "landmark_city":   {"prefix": "the {S} is located in the city of", "slot": "the city", "style": "proper"},
+  "company_country": {"prefix": "the home country of the company {S} is", "slot": "the home country", "style": "proper"},
+  "city_country":    {"prefix": "the city of {S} is located in the country of", "slot": "the country", "style": "proper"},
+  "element_symbol":  {"prefix": "the chemical symbol for {S} is", "slot": "the chemical symbol", "style": "lower"},
+  "antonym":         {"prefix": "the opposite of {S} is", "slot": "the opposite", "style": "lower"},
+  "object_color":    {"prefix": "the color of {S} is", "slot": "the color", "style": "lower"},
+  "book_author":     {"prefix": "the book {S} was written by", "slot": "the author", "question": "who is {slot}?", "style": "proper"}
+}

@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Scratch / intermediate outputs
+tmp/
+idea/test/tmp/
+
+# drawio backups
+*.bkp
+.$*
+
+# Raw experiment dumps (large, regenerable)
+idea/experiment/unrealized_prediction/results/*/attn.csv
+idea/experiment/unrealized_prediction/results/*/patch.csv
+
+# Secrets
+.env
+.env.*

@@ -1,0 +1,22 @@
+{
+ "model_tag": "qwen25-7b-inst",
+ "n_items": 684,
+ "n_rows": 8208,
+ "rows_per_item": 12,
+ "group": 12,
+ "start_layer_all_rows": 0,
+ "layer_specs": {
+  "none": "none",
+  "late": "from24",
+  "mid": "to14",
+  "all": "all"
+ },
+ "order": "ablation hook on residual entering layer j at i, then k_proj/v_proj outputs at i overwritten by WC values in patched layers",
+ "code_hash": "3be7a99709143811",
+ "timings": {
+  "load_s": 19.92628812789917,
+  "experiment_s": 95.92078948020935,
+  "total_s": 116.40421867370605
+ },
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

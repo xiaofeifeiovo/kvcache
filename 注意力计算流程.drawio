@@ -1,0 +1,40 @@
+<mxfile host="Electron">
+  <diagram id="raster2drawio" name="Attention">
+    <mxGraphModel dx="1483" dy="1162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1620" pageHeight="1050" background="#FFFFFF" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="input-y" parent="1" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;fontFamily=Times New Roman;fontSize=32;align=center;verticalAlign=middle;spacing=18;overflow=visible;shadow=0;" value="\(\displaystyle Y\quad \begin{bmatrix}\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\vdots\\[0.3em]\rule{3.5em}{0.035em}\end{bmatrix}\)" vertex="1">
+          <mxGeometry height="380" width="380" x="90" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="keys-k" parent="1" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;fontFamily=Times New Roman;fontSize=32;align=center;verticalAlign=middle;spacing=18;overflow=visible;shadow=0;" value="\(\displaystyle K\quad \begin{bmatrix}\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\vdots\\[0.3em]\rule{3.5em}{0.035em}\end{bmatrix}\)" vertex="1">
+          <mxGeometry height="380" width="380" x="1020" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="queries-q" parent="1" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;fontFamily=Times New Roman;fontSize=32;align=center;verticalAlign=middle;spacing=18;overflow=visible;shadow=0;" value="\(\displaystyle Q\quad \begin{bmatrix}\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\rule{3.5em}{0.035em}\\[0.3em]\vdots\\[0.3em]\rule{3.5em}{0.035em}\end{bmatrix}\)" vertex="1">
+          <mxGeometry height="380" width="380" x="90" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="attention-a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;fontFamily=Times New Roman;fontSize=44;align=center;verticalAlign=middle;spacing=18;overflow=visible;shadow=0;" value="\(\displaystyle \widetilde{E}=\frac{QK^{T}}{\sqrt{d_k}}+M\)" vertex="1">
+          <mxGeometry height="320" width="610" x="920" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="input-y" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=12;startArrow=none;fontFamily=Times New Roman;fontSize=34;align=center;verticalAlign=middle;whiteSpace=nowrap;labelWidth=320;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="keys-k" value="\(\displaystyle\begin{gathered}K=YW_k\end{gathered}\)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="input-y" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=12;startArrow=none;fontFamily=Times New Roman;fontSize=34;align=center;verticalAlign=middle;whiteSpace=nowrap;labelWidth=320;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="queries-q" value="\(\displaystyle\begin{gathered}Q=YW_q\end{gathered}\)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="185" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="keys-k" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=12;startArrow=none;fontFamily=Times New Roman;fontSize=34;align=center;verticalAlign=middle;whiteSpace=nowrap;labelWidth=320;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;entryX=0.47540983606557374;entryY=0;" target="attention-a" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="queries-q" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=2.5;endArrow=block;endFill=1;endSize=12;startArrow=none;fontFamily=Times New Roman;fontSize=34;align=center;verticalAlign=middle;whiteSpace=nowrap;labelWidth=320;exitDx=0;exitDy=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="attention-a" value="">
+          <mxGeometry relative="1" x="-0.0013" y="40" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

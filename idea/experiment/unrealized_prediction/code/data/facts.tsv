@@ -1,0 +1,982 @@
+rel	subject	value
+capital	Afghanistan	Kabul
+language	Afghanistan	Pashto
+currency	Afghanistan	afghani
+capital	Albania	Tirana
+language	Albania	Albanian
+currency	Albania	lek
+capital	Algeria	Algiers
+language	Algeria	Arabic
+currency	Algeria	dinar
+capital	Argentina	Buenos Aires
+language	Argentina	Spanish
+currency	Argentina	peso
+capital	Armenia	Yerevan
+language	Armenia	Armenian
+currency	Armenia	dram
+capital	Australia	Canberra
+language	Australia	English
+currency	Australia	dollar
+capital	Austria	Vienna
+language	Austria	German
+currency	Austria	euro
+capital	Azerbaijan	Baku
+language	Azerbaijan	Azerbaijani
+currency	Azerbaijan	manat
+capital	Bangladesh	Dhaka
+language	Bangladesh	Bengali
+currency	Bangladesh	taka
+capital	Belarus	Minsk
+language	Belarus	Belarusian
+currency	Belarus	ruble
+capital	Belgium	Brussels
+language	Belgium	Dutch
+currency	Belgium	euro
+capital	Brazil	Brasilia
+language	Brazil	Portuguese
+currency	Brazil	real
+capital	Bulgaria	Sofia
+language	Bulgaria	Bulgarian
+currency	Bulgaria	lev
+capital	Cambodia	Phnom Penh
+language	Cambodia	Khmer
+currency	Cambodia	riel
+capital	Cameroon	Yaounde
+language	Cameroon	French
+currency	Cameroon	franc
+capital	Canada	Ottawa
+language	Canada	English
+currency	Canada	dollar
+capital	Chile	Santiago
+language	Chile	Spanish
+currency	Chile	peso
+capital	China	Beijing
+language	China	Mandarin
+currency	China	yuan
+capital	Colombia	Bogota
+language	Colombia	Spanish
+currency	Colombia	peso
+capital	Croatia	Zagreb
+language	Croatia	Croatian
+currency	Croatia	euro
+capital	Cuba	Havana
+language	Cuba	Spanish
+currency	Cuba	peso
+capital	Cyprus	Nicosia
+language	Cyprus	Greek
+currency	Cyprus	euro
+capital	Denmark	Copenhagen
+language	Denmark	Danish
+currency	Denmark	krone
+capital	Ecuador	Quito
+language	Ecuador	Spanish
+currency	Ecuador	dollar
+capital	Egypt	Cairo
+language	Egypt	Arabic
+currency	Egypt	pound
+capital	Estonia	Tallinn
+language	Estonia	Estonian
+currency	Estonia	euro
+capital	Ethiopia	Addis Ababa
+language	Ethiopia	Amharic
+currency	Ethiopia	birr
+capital	Finland	Helsinki
+language	Finland	Finnish
+currency	Finland	euro
+capital	France	Paris
+language	France	French
+currency	France	euro
+capital	Germany	Berlin
+language	Germany	German
+currency	Germany	euro
+capital	Ghana	Accra
+language	Ghana	English
+currency	Ghana	cedi
+capital	Greece	Athens
+language	Greece	Greek
+currency	Greece	euro
+capital	Hungary	Budapest
+language	Hungary	Hungarian
+currency	Hungary	forint
+capital	Iceland	Reykjavik
+language	Iceland	Icelandic
+currency	Iceland	krona
+capital	India	New Delhi
+language	India	Hindi
+currency	India	rupee
+capital	Indonesia	Jakarta
+language	Indonesia	Indonesian
+currency	Indonesia	rupiah
+capital	Iran	Tehran
+language	Iran	Persian
+currency	Iran	rial
+capital	Iraq	Baghdad
+language	Iraq	Arabic
+currency	Iraq	dinar
+capital	Ireland	Dublin
+language	Ireland	Irish
+currency	Ireland	euro
+capital	Israel	Jerusalem
+language	Israel	Hebrew
+currency	Israel	shekel
+capital	Italy	Rome
+language	Italy	Italian
+currency	Italy	euro
+capital	Jamaica	Kingston
+language	Jamaica	English
+currency	Jamaica	dollar
+capital	Japan	Tokyo
+language	Japan	Japanese
+currency	Japan	yen
+capital	Jordan	Amman
+language	Jordan	Arabic
+currency	Jordan	dinar
+capital	Kazakhstan	Astana
+language	Kazakhstan	Kazakh
+currency	Kazakhstan	tenge
+capital	Kenya	Nairobi
+language	Kenya	Swahili
+currency	Kenya	shilling
+capital	Kyrgyzstan	Bishkek
+language	Kyrgyzstan	Kyrgyz
+currency	Kyrgyzstan	som
+capital	Laos	Vientiane
+language	Laos	Lao
+currency	Laos	kip
+capital	Latvia	Riga
+language	Latvia	Latvian
+currency	Latvia	euro
+capital	Lebanon	Beirut
+language	Lebanon	Arabic
+currency	Lebanon	pound
+capital	Libya	Tripoli
+language	Libya	Arabic
+currency	Libya	dinar
+capital	Lithuania	Vilnius
+language	Lithuania	Lithuanian
+currency	Lithuania	euro
+capital	Madagascar	Antananarivo
+language	Madagascar	Malagasy
+currency	Madagascar	ariary
+capital	Malaysia	Kuala Lumpur
+language	Malaysia	Malay
+currency	Malaysia	ringgit
+capital	Mali	Bamako
+language	Mali	French
+currency	Mali	franc
+capital	Malta	Valletta
+language	Malta	Maltese
+currency	Malta	euro
+capital	Mexico	Mexico City
+language	Mexico	Spanish
+currency	Mexico	peso
+capital	Moldova	Chisinau
+language	Moldova	Romanian
+currency	Moldova	leu
+capital	Mongolia	Ulaanbaatar
+language	Mongolia	Mongolian
+currency	Mongolia	tugrik
+capital	Morocco	Rabat
+language	Morocco	Arabic
+currency	Morocco	dirham
+capital	Mozambique	Maputo
+language	Mozambique	Portuguese
+currency	Mozambique	metical
+capital	Myanmar	Naypyidaw
+language	Myanmar	Burmese
+currency	Myanmar	kyat
+capital	Nepal	Kathmandu
+language	Nepal	Nepali
+currency	Nepal	rupee
+capital	New Zealand	Wellington
+language	New Zealand	English
+currency	New Zealand	dollar
+capital	Nicaragua	Managua
+language	Nicaragua	Spanish
+currency	Nicaragua	cordoba
+capital	Niger	Niamey
+language	Niger	French
+currency	Niger	franc
+capital	Nigeria	Abuja
+language	Nigeria	English
+currency	Nigeria	naira
+capital	North Korea	Pyongyang
+language	North Korea	Korean
+currency	North Korea	won
+capital	Norway	Oslo
+language	Norway	Norwegian
+currency	Norway	krone
+capital	Oman	Muscat
+language	Oman	Arabic
+currency	Oman	rial
+capital	Pakistan	Islamabad
+language	Pakistan	Urdu
+currency	Pakistan	rupee
+capital	Paraguay	Asuncion
+language	Paraguay	Spanish
+currency	Paraguay	guarani
+capital	Peru	Lima
+language	Peru	Spanish
+currency	Peru	sol
+capital	Poland	Warsaw
+language	Poland	Polish
+currency	Poland	zloty
+capital	Portugal	Lisbon
+language	Portugal	Portuguese
+currency	Portugal	euro
+capital	Qatar	Doha
+language	Qatar	Arabic
+currency	Qatar	riyal
+capital	Romania	Bucharest
+language	Romania	Romanian
+currency	Romania	leu
+capital	Russia	Moscow
+language	Russia	Russian
+currency	Russia	ruble
+capital	Rwanda	Kigali
+language	Rwanda	Kinyarwanda
+currency	Rwanda	franc
+capital	Saudi Arabia	Riyadh
+language	Saudi Arabia	Arabic
+currency	Saudi Arabia	riyal
+capital	Senegal	Dakar
+language	Senegal	French
+currency	Senegal	franc
+capital	Serbia	Belgrade
+language	Serbia	Serbian
+currency	Serbia	dinar
+capital	Slovakia	Bratislava
+language	Slovakia	Slovak
+currency	Slovakia	euro
+capital	Slovenia	Ljubljana
+language	Slovenia	Slovenian
+currency	Slovenia	euro
+capital	Somalia	Mogadishu
+language	Somalia	Somali
+currency	Somalia	shilling
+capital	South Africa	Pretoria
+language	South Africa	Zulu
+currency	South Africa	rand
+capital	South Korea	Seoul
+language	South Korea	Korean
+currency	South Korea	won
+capital	Spain	Madrid
+language	Spain	Spanish
+currency	Spain	euro
+capital	Sri Lanka	Colombo
+language	Sri Lanka	Sinhala
+currency	Sri Lanka	rupee
+capital	Sudan	Khartoum
+language	Sudan	Arabic
+currency	Sudan	pound
+capital	Sweden	Stockholm
+language	Sweden	Swedish
+currency	Sweden	krona
+capital	Switzerland	Bern
+language	Switzerland	German
+currency	Switzerland	franc
+capital	Syria	Damascus
+language	Syria	Arabic
+currency	Syria	pound
+capital	Taiwan	Taipei
+language	Taiwan	Mandarin
+currency	Taiwan	dollar
+capital	Tajikistan	Dushanbe
+language	Tajikistan	Tajik
+currency	Tajikistan	somoni
+capital	Tanzania	Dodoma
+language	Tanzania	Swahili
+currency	Tanzania	shilling
+capital	Thailand	Bangkok
+language	Thailand	Thai
+currency	Thailand	baht
+capital	Tunisia	Tunis
+language	Tunisia	Arabic
+currency	Tunisia	dinar
+capital	Turkey	Ankara
+language	Turkey	Turkish
+currency	Turkey	lira
+capital	Turkmenistan	Ashgabat
+language	Turkmenistan	Turkmen
+currency	Turkmenistan	manat
+capital	Uganda	Kampala
+language	Uganda	English
+currency	Uganda	shilling
+capital	Ukraine	Kyiv
+language	Ukraine	Ukrainian
+currency	Ukraine	hryvnia
+capital	the United Kingdom	London
+language	the United Kingdom	English
+currency	the United Kingdom	pound
+capital	the United States	Washington
+language	the United States	English
+currency	the United States	dollar
+capital	Uruguay	Montevideo
+language	Uruguay	Spanish
+currency	Uruguay	peso
+capital	Uzbekistan	Tashkent
+language	Uzbekistan	Uzbek
+currency	Uzbekistan	som
+capital	Venezuela	Caracas
+language	Venezuela	Spanish
+currency	Venezuela	bolivar
+capital	Vietnam	Hanoi
+language	Vietnam	Vietnamese
+currency	Vietnam	dong
+capital	Yemen	Sanaa
+language	Yemen	Arabic
+currency	Yemen	rial
+capital	Zambia	Lusaka
+language	Zambia	English
+currency	Zambia	kwacha
+capital	Zimbabwe	Harare
+language	Zimbabwe	English
+currency	Zimbabwe	dollar
+capital	Bhutan	Thimphu
+language	Bhutan	Dzongkha
+currency	Bhutan	ngultrum
+capital	Botswana	Gaborone
+language	Botswana	English
+currency	Botswana	pula
+capital	Namibia	Windhoek
+language	Namibia	English
+currency	Namibia	dollar
+capital	Angola	Luanda
+language	Angola	Portuguese
+currency	Angola	kwanza
+capital	Liberia	Monrovia
+language	Liberia	English
+currency	Liberia	dollar
+capital	Honduras	Tegucigalpa
+language	Honduras	Spanish
+currency	Honduras	lempira
+capital	Guatemala	Guatemala City
+language	Guatemala	Spanish
+currency	Guatemala	quetzal
+capital	Costa Rica	San Jose
+language	Costa Rica	Spanish
+currency	Costa Rica	colon
+capital	Bahrain	Manama
+language	Bahrain	Arabic
+currency	Bahrain	dinar
+capital	Fiji	Suva
+language	Fiji	English
+currency	Fiji	dollar
+capital	Eritrea	Asmara
+language	Eritrea	Tigrinya
+currency	Eritrea	nakfa
+capital	Malawi	Lilongwe
+language	Malawi	English
+currency	Malawi	kwacha
+capital	Gabon	Libreville
+language	Gabon	French
+currency	Gabon	franc
+capital	Burkina Faso	Ouagadougou
+language	Burkina Faso	French
+currency	Burkina Faso	franc
+capital	Mauritania	Nouakchott
+language	Mauritania	Arabic
+currency	Mauritania	ouguiya
+capital	North Macedonia	Skopje
+language	North Macedonia	Macedonian
+currency	North Macedonia	denar
+capital	Montenegro	Podgorica
+language	Montenegro	Montenegrin
+currency	Montenegro	euro
+capital	Georgia	Tbilisi
+language	Georgia	Georgian
+currency	Georgia	lari
+capital	the Netherlands	Amsterdam
+language	the Netherlands	Dutch
+currency	the Netherlands	euro
+capital	the Philippines	Manila
+language	the Philippines	Filipino
+currency	the Philippines	peso
+capital	the Czech Republic	Prague
+language	the Czech Republic	Czech
+currency	the Czech Republic	koruna
+capital	Bosnia and Herzegovina	Sarajevo
+language	Bosnia and Herzegovina	Bosnian
+currency	Bosnia and Herzegovina	mark
+landmark_city	Eiffel Tower	Paris
+landmark_city	Louvre Museum	Paris
+landmark_city	Arc de Triomphe	Paris
+landmark_city	Notre-Dame Cathedral	Paris
+landmark_city	Sacre-Coeur Basilica	Paris
+landmark_city	Colosseum	Rome
+landmark_city	Trevi Fountain	Rome
+landmark_city	Pantheon	Rome
+landmark_city	Spanish Steps	Rome
+landmark_city	Big Ben	London
+landmark_city	Tower Bridge	London
+landmark_city	Buckingham Palace	London
+landmark_city	Westminster Abbey	London
+landmark_city	British Museum	London
+landmark_city	Hyde Park	London
+landmark_city	Statue of Liberty	New York
+landmark_city	Empire State Building	New York
+landmark_city	Central Park	New York
+landmark_city	Times Square	New York
+landmark_city	Golden Gate Bridge	San Francisco
+landmark_city	Alcatraz Island	San Francisco
+landmark_city	Brandenburg Gate	Berlin
+landmark_city	Reichstag Building	Berlin
+landmark_city	Checkpoint Charlie	Berlin
+landmark_city	Sagrada Familia	Barcelona
+landmark_city	Park Guell	Barcelona
+landmark_city	Casa Batllo	Barcelona
+landmark_city	Acropolis	Athens
+landmark_city	Parthenon	Athens
+landmark_city	Kremlin	Moscow
+landmark_city	Red Square	Moscow
+landmark_city	Forbidden City	Beijing
+landmark_city	Temple of Heaven	Beijing
+landmark_city	Tiananmen Square	Beijing
+landmark_city	Burj Khalifa	Dubai
+landmark_city	Taj Mahal	Agra
+landmark_city	Christ the Redeemer statue	Rio de Janeiro
+landmark_city	Sugarloaf Mountain	Rio de Janeiro
+landmark_city	Copacabana Beach	Rio de Janeiro
+landmark_city	Space Needle	Seattle
+landmark_city	Hagia Sophia	Istanbul
+landmark_city	Blue Mosque	Istanbul
+landmark_city	Topkapi Palace	Istanbul
+landmark_city	Galata Tower	Istanbul
+landmark_city	Alhambra	Granada
+landmark_city	Petronas Towers	Kuala Lumpur
+landmark_city	CN Tower	Toronto
+landmark_city	Prado Museum	Madrid
+landmark_city	Royal Palace of Madrid	Madrid
+landmark_city	Charles Bridge	Prague
+landmark_city	Rijksmuseum	Amsterdam
+landmark_city	Anne Frank House	Amsterdam
+landmark_city	Hermitage Museum	Saint Petersburg
+landmark_city	Atomium	Brussels
+landmark_city	Manneken Pis	Brussels
+landmark_city	Hollywood Sign	Los Angeles
+landmark_city	Willis Tower	Chicago
+landmark_city	Cloud Gate sculpture	Chicago
+landmark_city	Liberty Bell	Philadelphia
+landmark_city	White House	Washington
+landmark_city	Lincoln Memorial	Washington
+landmark_city	Senso-ji Temple	Tokyo
+landmark_city	Shibuya Crossing	Tokyo
+landmark_city	Fushimi Inari Shrine	Kyoto
+landmark_city	Kinkaku-ji Temple	Kyoto
+landmark_city	Gyeongbokgung Palace	Seoul
+landmark_city	Marina Bay Sands	Singapore
+landmark_city	Wat Arun	Bangkok
+landmark_city	Grand Palace	Bangkok
+landmark_city	Western Wall	Jerusalem
+landmark_city	Dome of the Rock	Jerusalem
+landmark_city	Uffizi Gallery	Florence
+landmark_city	Ponte Vecchio	Florence
+landmark_city	Rialto Bridge	Venice
+landmark_city	Doge's Palace	Venice
+landmark_city	La Scala opera house	Milan
+landmark_city	Belem Tower	Lisbon
+landmark_city	Schonbrunn Palace	Vienna
+landmark_city	Hofburg Palace	Vienna
+landmark_city	Table Mountain	Cape Town
+landmark_city	Bund waterfront	Shanghai
+landmark_city	Oriental Pearl Tower	Shanghai
+landmark_city	Victoria Peak	Hong Kong
+landmark_city	Gateway of India	Mumbai
+landmark_city	Red Fort	Delhi
+landmark_city	Little Mermaid statue	Copenhagen
+landmark_city	Tivoli Gardens	Copenhagen
+landmark_city	Vasa Museum	Stockholm
+landmark_city	Opera House of Sydney	Sydney
+landmark_city	Guinness Storehouse	Dublin
+landmark_city	Gateway Arch	St. Louis
+landmark_city	French Quarter	New Orleans
+landmark_city	Alamo Mission	San Antonio
+company_country	Toyota	Japan
+company_country	Honda	Japan
+company_country	Sony	Japan
+company_country	Nintendo	Japan
+company_country	Panasonic	Japan
+company_country	Canon	Japan
+company_country	Mitsubishi	Japan
+company_country	Nissan	Japan
+company_country	Yamaha	Japan
+company_country	Samsung	South Korea
+company_country	Hyundai	South Korea
+company_country	Kia	South Korea
+company_country	Siemens	Germany
+company_country	Volkswagen	Germany
+company_country	BMW	Germany
+company_country	Adidas	Germany
+company_country	Bosch	Germany
+company_country	SAP	Germany
+company_country	Bayer	Germany
+company_country	Porsche	Germany
+company_country	Lufthansa	Germany
+company_country	Nestle	Switzerland
+company_country	Novartis	Switzerland
+company_country	Rolex	Switzerland
+company_country	Roche	Switzerland
+company_country	Swatch	Switzerland
+company_country	IKEA	Sweden
+company_country	Volvo	Sweden
+company_country	Spotify	Sweden
+company_country	Ericsson	Sweden
+company_country	Nokia	Finland
+company_country	Lego	Denmark
+company_country	Carlsberg	Denmark
+company_country	Maersk	Denmark
+company_country	Heineken	Netherlands
+company_country	Philips	Netherlands
+company_country	Renault	France
+company_country	Peugeot	France
+company_country	Michelin	France
+company_country	Airbus	France
+company_country	Danone	France
+company_country	Chanel	France
+company_country	Ferrari	Italy
+company_country	Fiat	Italy
+company_country	Gucci	Italy
+company_country	Prada	Italy
+company_country	Barilla	Italy
+company_country	Lamborghini	Italy
+company_country	Zara	Spain
+company_country	Santander	Spain
+company_country	Huawei	China
+company_country	Alibaba	China
+company_country	Tencent	China
+company_country	Lenovo	China
+company_country	Xiaomi	China
+company_country	Tata	India
+company_country	Infosys	India
+company_country	Wipro	India
+company_country	Gazprom	Russia
+company_country	Lukoil	Russia
+company_country	Aeroflot	Russia
+company_country	Petrobras	Brazil
+company_country	Embraer	Brazil
+company_country	Microsoft	United States
+company_country	Boeing	United States
+company_country	Walmart	United States
+company_country	Rolls-Royce	United Kingdom
+company_country	Tesco	United Kingdom
+company_country	Bombardier	Canada
+company_country	Shopify	Canada
+company_country	Qantas	Australia
+company_country	Foxconn	Taiwan
+company_country	Acer	Taiwan
+company_country	Asus	Taiwan
+company_country	Skoda	Czech Republic
+company_country	Equinor	Norway
+company_country	Pemex	Mexico
+company_country	Aramco	Saudi Arabia
+company_country	Emirates	United Arab Emirates
+company_country	Turkish Airlines	Turkey
+city_country	Lyon	France
+city_country	Marseille	France
+city_country	Toulouse	France
+city_country	Bordeaux	France
+city_country	Munich	Germany
+city_country	Hamburg	Germany
+city_country	Frankfurt	Germany
+city_country	Cologne	Germany
+city_country	Stuttgart	Germany
+city_country	Milan	Italy
+city_country	Naples	Italy
+city_country	Turin	Italy
+city_country	Florence	Italy
+city_country	Venice	Italy
+city_country	Barcelona	Spain
+city_country	Seville	Spain
+city_country	Valencia	Spain
+city_country	Bilbao	Spain
+city_country	Porto	Portugal
+city_country	Manchester	England
+city_country	Liverpool	England
+city_country	Glasgow	Scotland
+city_country	Osaka	Japan
+city_country	Kyoto	Japan
+city_country	Nagoya	Japan
+city_country	Yokohama	Japan
+city_country	Sapporo	Japan
+city_country	Busan	South Korea
+city_country	Shanghai	China
+city_country	Guangzhou	China
+city_country	Shenzhen	China
+city_country	Chengdu	China
+city_country	Wuhan	China
+city_country	Mumbai	India
+city_country	Kolkata	India
+city_country	Chennai	India
+city_country	Bangalore	India
+city_country	Karachi	Pakistan
+city_country	Lahore	Pakistan
+city_country	Istanbul	Turkey
+city_country	Izmir	Turkey
+city_country	Casablanca	Morocco
+city_country	Marrakech	Morocco
+city_country	Alexandria	Egypt
+city_country	Lagos	Nigeria
+city_country	Johannesburg	South Africa
+city_country	Durban	South Africa
+city_country	Toronto	Canada
+city_country	Vancouver	Canada
+city_country	Montreal	Canada
+city_country	Sydney	Australia
+city_country	Melbourne	Australia
+city_country	Perth	Australia
+city_country	Brisbane	Australia
+city_country	Auckland	New Zealand
+city_country	Sao Paulo	Brazil
+city_country	Salvador	Brazil
+city_country	Guadalajara	Mexico
+city_country	Monterrey	Mexico
+city_country	Medellin	Colombia
+city_country	Valparaiso	Chile
+city_country	Cordoba	Argentina
+city_country	Rosario	Argentina
+city_country	Novosibirsk	Russia
+city_country	Kazan	Russia
+city_country	Krakow	Poland
+city_country	Gdansk	Poland
+city_country	Rotterdam	Netherlands
+city_country	Antwerp	Belgium
+city_country	Geneva	Switzerland
+city_country	Zurich	Switzerland
+city_country	Basel	Switzerland
+city_country	Salzburg	Austria
+city_country	Gothenburg	Sweden
+city_country	Bergen	Norway
+city_country	Thessaloniki	Greece
+city_country	Haifa	Israel
+city_country	Jeddah	Saudi Arabia
+city_country	Chiang Mai	Thailand
+city_country	Surabaya	Indonesia
+city_country	Almaty	Kazakhstan
+city_country	Samarkand	Uzbekistan
+city_country	Odessa	Ukraine
+city_country	Kharkiv	Ukraine
+city_country	Chicago	United States
+city_country	Houston	United States
+city_country	Mombasa	Kenya
+city_country	Aleppo	Syria
+city_country	Mandalay	Myanmar
+city_country	Da Nang	Vietnam
+element_symbol	hydrogen	H
+element_symbol	helium	He
+element_symbol	lithium	Li
+element_symbol	carbon	C
+element_symbol	nitrogen	N
+element_symbol	oxygen	O
+element_symbol	fluorine	F
+element_symbol	neon	Ne
+element_symbol	sodium	Na
+element_symbol	magnesium	Mg
+element_symbol	aluminum	Al
+element_symbol	silicon	Si
+element_symbol	phosphorus	P
+element_symbol	sulfur	S
+element_symbol	chlorine	Cl
+element_symbol	argon	Ar
+element_symbol	potassium	K
+element_symbol	calcium	Ca
+element_symbol	titanium	Ti
+element_symbol	chromium	Cr
+element_symbol	manganese	Mn
+element_symbol	iron	Fe
+element_symbol	cobalt	Co
+element_symbol	nickel	Ni
+element_symbol	copper	Cu
+element_symbol	zinc	Zn
+element_symbol	arsenic	As
+element_symbol	selenium	Se
+element_symbol	bromine	Br
+element_symbol	krypton	Kr
+element_symbol	silver	Ag
+element_symbol	tin	Sn
+element_symbol	iodine	I
+element_symbol	xenon	Xe
+element_symbol	gold	Au
+element_symbol	mercury	Hg
+element_symbol	lead	Pb
+element_symbol	uranium	U
+element_symbol	platinum	Pt
+element_symbol	tungsten	W
+element_symbol	radium	Ra
+element_symbol	radon	Rn
+element_symbol	plutonium	Pu
+element_symbol	barium	Ba
+element_symbol	cesium	Cs
+element_symbol	strontium	Sr
+element_symbol	beryllium	Be
+element_symbol	boron	B
+element_symbol	gallium	Ga
+element_symbol	germanium	Ge
+element_symbol	rubidium	Rb
+element_symbol	zirconium	Zr
+element_symbol	molybdenum	Mo
+element_symbol	palladium	Pd
+element_symbol	cadmium	Cd
+element_symbol	antimony	Sb
+element_symbol	bismuth	Bi
+element_symbol	thorium	Th
+element_symbol	vanadium	V
+element_symbol	scandium	Sc
+element_symbol	iridium	Ir
+element_symbol	osmium	Os
+antonym	hot	cold
+antonym	big	small
+antonym	tall	short
+antonym	fast	slow
+antonym	happy	sad
+antonym	rich	poor
+antonym	strong	weak
+antonym	early	late
+antonym	open	closed
+antonym	wet	dry
+antonym	full	empty
+antonym	heavy	light
+antonym	high	low
+antonym	thick	thin
+antonym	wide	narrow
+antonym	loud	quiet
+antonym	clean	dirty
+antonym	cheap	expensive
+antonym	love	hate
+antonym	win	lose
+antonym	buy	sell
+antonym	push	pull
+antonym	give	take
+antonym	true	false
+antonym	good	bad
+antonym	black	white
+antonym	day	night
+antonym	north	south
+antonym	east	west
+antonym	left	right
+antonym	inside	outside
+antonym	before	after
+antonym	above	below
+antonym	top	bottom
+antonym	front	back
+antonym	first	last
+antonym	always	never
+antonym	alive	dead
+antonym	sweet	sour
+antonym	smooth	rough
+antonym	brave	cowardly
+antonym	friend	enemy
+antonym	war	peace
+antonym	victory	defeat
+antonym	success	failure
+antonym	increase	decrease
+antonym	accept	reject
+antonym	arrive	depart
+antonym	entrance	exit
+antonym	question	answer
+antonym	maximum	minimum
+antonym	positive	negative
+antonym	ancient	modern
+antonym	possible	impossible
+antonym	legal	illegal
+antonym	major	minor
+antonym	private	public
+antonym	rural	urban
+antonym	male	female
+antonym	husband	wife
+antonym	king	queen
+antonym	boy	girl
+antonym	brother	sister
+antonym	father	mother
+antonym	son	daughter
+antonym	heaven	hell
+antonym	sunrise	sunset
+antonym	winter	summer
+antonym	floor	ceiling
+antonym	guilty	innocent
+antonym	optimist	pessimist
+antonym	import	export
+antonym	input	output
+antonym	offense	defense
+antonym	ascend	descend
+antonym	include	exclude
+antonym	remember	forget
+antonym	laugh	cry
+antonym	shallow	deep
+antonym	near	far
+antonym	asleep	awake
+antonym	absent	present
+antonym	multiply	divide
+antonym	add	subtract
+antonym	plus	minus
+antonym	wild	tame
+antonym	solid	liquid
+antonym	vertical	horizontal
+antonym	together	apart
+antonym	everything	nothing
+antonym	rise	fall
+antonym	sink	float
+antonym	majority	minority
+antonym	superior	inferior
+antonym	dawn	dusk
+antonym	cause	effect
+antonym	teacher	student
+antonym	polite	rude
+antonym	humble	proud
+antonym	visible	invisible
+antonym	safe	dangerous
+object_color	fresh snow	white
+object_color	grass	green
+object_color	the clear sky	blue
+object_color	coal	black
+object_color	blood	red
+object_color	milk	white
+object_color	ripe bananas	yellow
+object_color	lemons	yellow
+object_color	carrots	orange
+object_color	ripe tomatoes	red
+object_color	milk chocolate	brown
+object_color	emeralds	green
+object_color	rubies	red
+object_color	sapphires	blue
+object_color	lavender	purple
+object_color	violets	purple
+object_color	pumpkins	orange
+object_color	strawberries	red
+object_color	cherries	red
+object_color	limes	green
+object_color	broccoli	green
+object_color	spinach	green
+object_color	eggplants	purple
+object_color	pearls	white
+object_color	ravens	black
+object_color	crows	black
+object_color	flamingos	pink
+object_color	canaries	yellow
+object_color	polar bears	white
+object_color	swans	white
+object_color	tar	black
+object_color	ink	black
+object_color	chalk	white
+object_color	mud	brown
+object_color	the deep ocean	blue
+object_color	blue jeans	blue
+object_color	bricks	red
+object_color	fire trucks	red
+object_color	school buses	yellow
+object_color	salt	white
+object_color	sugar	white
+object_color	cotton	white
+object_color	mint leaves	green
+object_color	peas	green
+object_color	frogs	green
+object_color	coffee beans	brown
+object_color	tree bark	brown
+object_color	elephants	grey
+object_color	smoke	grey
+object_color	cream	white
+object_color	plums	purple
+object_color	sunflowers	yellow
+object_color	soot	black
+object_color	ivory	white
+object_color	cucumbers	green
+object_color	lettuce	green
+object_color	pink grapefruit	pink
+object_color	oranges	orange
+object_color	egg yolks	yellow
+object_color	tangerines	orange
+book_author	Pride and Prejudice	Jane Austen
+book_author	Sense and Sensibility	Jane Austen
+book_author	Nineteen Eighty-Four	George Orwell
+book_author	Animal Farm	George Orwell
+book_author	War and Peace	Leo Tolstoy
+book_author	Anna Karenina	Leo Tolstoy
+book_author	Crime and Punishment	Fyodor Dostoevsky
+book_author	The Brothers Karamazov	Fyodor Dostoevsky
+book_author	Moby-Dick	Herman Melville
+book_author	The Great Gatsby	F. Scott Fitzgerald
+book_author	To Kill a Mockingbird	Harper Lee
+book_author	The Catcher in the Rye	J.D. Salinger
+book_author	Ulysses	James Joyce
+book_author	Don Quixote	Miguel de Cervantes
+book_author	One Hundred Years of Solitude	Gabriel Garcia Marquez
+book_author	The Old Man and the Sea	Ernest Hemingway
+book_author	A Farewell to Arms	Ernest Hemingway
+book_author	Oliver Twist	Charles Dickens
+book_author	Great Expectations	Charles Dickens
+book_author	A Tale of Two Cities	Charles Dickens
+book_author	Jane Eyre	Charlotte Bronte
+book_author	Wuthering Heights	Emily Bronte
+book_author	Frankenstein	Mary Shelley
+book_author	Dracula	Bram Stoker
+book_author	The Odyssey	Homer
+book_author	The Iliad	Homer
+book_author	The Divine Comedy	Dante Alighieri
+book_author	Les Miserables	Victor Hugo
+book_author	The Hunchback of Notre-Dame	Victor Hugo
+book_author	The Count of Monte Cristo	Alexandre Dumas
+book_author	The Three Musketeers	Alexandre Dumas
+book_author	Madame Bovary	Gustave Flaubert
+book_author	The Stranger	Albert Camus
+book_author	The Plague	Albert Camus
+book_author	The Metamorphosis	Franz Kafka
+book_author	The Trial	Franz Kafka
+book_author	Lolita	Vladimir Nabokov
+book_author	The Grapes of Wrath	John Steinbeck
+book_author	Of Mice and Men	John Steinbeck
+book_author	Brave New World	Aldous Huxley
+book_author	Fahrenheit 451	Ray Bradbury
+book_author	The Hobbit	J.R.R. Tolkien
+book_author	The Lord of the Rings	J.R.R. Tolkien
+book_author	Alice's Adventures in Wonderland	Lewis Carroll
+book_author	The Adventures of Tom Sawyer	Mark Twain
+book_author	Adventures of Huckleberry Finn	Mark Twain
+book_author	Little Women	Louisa May Alcott
+book_author	Gone with the Wind	Margaret Mitchell
+book_author	The Picture of Dorian Gray	Oscar Wilde
+book_author	Heart of Darkness	Joseph Conrad
+book_author	Lord of the Flies	William Golding
+book_author	The Handmaid's Tale	Margaret Atwood
+book_author	Beloved	Toni Morrison
+book_author	On the Road	Jack Kerouac
+book_author	Slaughterhouse-Five	Kurt Vonnegut
+book_author	Catch-22	Joseph Heller
+book_author	On the Origin of Species	Charles Darwin
+book_author	A Brief History of Time	Stephen Hawking
+book_author	The Communist Manifesto	Karl Marx
+book_author	The Prince	Niccolo Machiavelli
+book_author	Leviathan	Thomas Hobbes
+book_author	The Wealth of Nations	Adam Smith
+book_author	The Art of War	Sun Tzu
+book_author	Treasure Island	Robert Louis Stevenson
+book_author	Robinson Crusoe	Daniel Defoe
+book_author	Gulliver's Travels	Jonathan Swift
+book_author	The Time Machine	H.G. Wells
+book_author	The War of the Worlds	H.G. Wells
+book_author	Twenty Thousand Leagues Under the Seas	Jules Verne
+book_author	Around the World in Eighty Days	Jules Verne
+book_author	The Little Prince	Antoine de Saint-Exupery
+book_author	The Alchemist	Paulo Coelho
+book_author	Siddhartha	Hermann Hesse
+book_author	Steppenwolf	Hermann Hesse
+book_author	The Name of the Rose	Umberto Eco
+book_author	Doctor Zhivago	Boris Pasternak
+book_author	The Master and Margarita	Mikhail Bulgakov
+book_author	Dune	Frank Herbert
+book_author	Foundation	Isaac Asimov
+book_author	The Shining	Stephen King
+book_author	The Da Vinci Code	Dan Brown
+book_author	Things Fall Apart	Chinua Achebe
+book_author	Midnight's Children	Salman Rushdie
+book_author	The Kite Runner	Khaled Hosseini
+book_author	Norwegian Wood	Haruki Murakami
+book_author	Middlemarch	George Eliot
+book_author	Mrs Dalloway	Virginia Woolf
+book_author	To the Lighthouse	Virginia Woolf
+book_author	The Scarlet Letter	Nathaniel Hawthorne
+book_author	Walden	Henry David Thoreau
+book_author	Leaves of Grass	Walt Whitman
+book_author	Paradise Lost	John Milton
+book_author	The Canterbury Tales	Geoffrey Chaucer
+book_author	Candide	Voltaire
+book_author	Thus Spoke Zarathustra	Friedrich Nietzsche
+book_author	Critique of Pure Reason	Immanuel Kant
